@@ -7,7 +7,7 @@
       "modernEditorTab.hoverBackground": "#00000000"
 
       // Pill tabs
-      // "editorGroupHeader.border": "#cdd3d7",
+      // "editorGroupHeader.border": "#d0d6db",
       // "tab.inactiveForeground": "#505b62",
       // "tab.unfocusedInactiveForeground": "#505b62",
       // "panelTitle.inactiveForeground": "#505b62",
@@ -20,7 +20,7 @@
       "modernEditorTab.hoverBackground": "#00000000"
 
       // Pill tabs
-      // "editorGroupHeader.border": "#d2d2d2",
+      // "editorGroupHeader.border": "#d5d5d5",
       // "tab.inactiveForeground": "#595959",
       // "tab.unfocusedInactiveForeground": "#595959",
       // "panelTitle.inactiveForeground": "#595959",

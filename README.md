@@ -49,7 +49,7 @@ VS Code supports **connected** (default) and **pill** tabs via `workbench.experi
   ```json
   "workbench.colorCustomizations": {
     "[Meridian]": {
-      "editorGroupHeader.border": "#cdd3d7",
+      "editorGroupHeader.border": "#d0d6db",
       "tab.inactiveForeground": "#505b62",
       "tab.unfocusedInactiveForeground": "#505b62",
       "panelTitle.inactiveForeground": "#505b62",
@@ -57,7 +57,7 @@ VS Code supports **connected** (default) and **pill** tabs via `workbench.experi
       "modernTab.hoverBackground": "#102d3d16"
     },
     "[Meridian Neutral]": {
-      "editorGroupHeader.border": "#d2d2d2",
+      "editorGroupHeader.border": "#d5d5d5",
       "tab.inactiveForeground": "#595959",
       "tab.unfocusedInactiveForeground": "#595959",
       "panelTitle.inactiveForeground": "#595959",
